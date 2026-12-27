@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 274" width="400" height="274" preserveAspectRatio="none" role="img" aria-label="sharknado55. Developer with a love for AI, design and things that move"><title>sharknado55. Developer with a love for AI, design and things that move</title><style>@media (prefers-reduced-motion:no-preference){
-.flow{animation:flow 22s cubic-bezier(.12,.5,.2,1)}
+.flow{animation:flow 22s cubic-bezier(.3,.4,.4,1)}
 .drop{animation:drop .7s cubic-bezier(.3,1.45,.5,1) both}
 .grow{animation:grow .95s cubic-bezier(.3,1.45,.5,1) both}
 .up{transform-box:fill-box;transform-origin:50% 100%;animation:up .75s cubic-bezier(.3,1.45,.5,1) both}
 .out{animation:out .8s cubic-bezier(.2,1.2,.4,1) both}
 }
-@keyframes flow{to{transform:translateX(-640px)}}
+@keyframes flow{from{transform:translateX(-192px)}}
 @keyframes drop{from{transform:scale(0)}}
 @keyframes grow{from{width:var(--h);height:var(--h)}}
 @keyframes up{from{opacity:0;transform:translateY(46px) scale(.4)}}
